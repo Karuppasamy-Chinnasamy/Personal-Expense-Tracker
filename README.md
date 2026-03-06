@@ -55,5 +55,5 @@ npm start
 
 ## Live Demo
 
-Add your deployed link here Vercel
+my deployed link here Vercel
 
