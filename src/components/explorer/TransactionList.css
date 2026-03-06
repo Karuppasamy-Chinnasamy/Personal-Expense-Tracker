@@ -1,0 +1,105 @@
+.transaction-container {
+  width: 80%;
+  margin: auto;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.transaction-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  background: #f7f7f7;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border-left: 5px solid #4caf50;
+  transition: 0.2s ease;
+}
+
+.transaction-item:hover {
+  background: #ececec;
+}
+
+.transaction-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-title-text {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.transaction-date {
+  font-size: 12px;
+  color: #777;
+}
+
+.transaction-amount {
+  font-weight: bold;
+  color: #e53935;
+}
+
+.transaction-actions button {
+  margin-left: 8px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #1976d2;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #125ca1;
+}
+
+.delete-btn:hover {
+  background-color: #c62828;
+}
+
+.link {
+  text-decoration: none;
+  color: #fefefe;
+  outline: none;
+}
+
+.btn-sum {
+  width: 100%;
+  background-color: #2b4d6e;
+  color: #fefefe;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  outline: none;
+  text-decoration: none;
+}
