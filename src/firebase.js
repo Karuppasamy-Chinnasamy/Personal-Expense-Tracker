@@ -3,7 +3,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBuAKA18UnZVSvqsddfDxVztyHcfc4l-rw",
+  apiKey: "api-key",
   authDomain: "expense-tracker-3be64.firebaseapp.com",
   projectId: "expense-tracker-3be64",
   storageBucket: "expense-tracker-3be64.firebasestorage.app",
